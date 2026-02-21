@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="https://soundside.ai/logo.png" alt="Soundside.ai" width="80" />
-
 # Soundside.ai
 
 ### The media production OS for AI agents.
 
 **One MCP endpoint. Every media tool. Zero glue code.**
 
-[![MCP](https://img.shields.io/badge/MCP-Compatible-6366f1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyek0xMSA3aDJ2NmgtMlY3em0wIDhoMnYyaC0ydi0yeiIvPjwvc3ZnPg==)](https://modelcontextprotocol.io)
+[![MCP](https://img.shields.io/badge/MCP-Compatible-6366f1?style=for-the-badge)](https://modelcontextprotocol.io)
 [![Website](https://img.shields.io/badge/soundside.ai-Visit-0ea5e9?style=for-the-badge)](https://soundside.ai)
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](https://github.com/soundside-ai/soundside/blob/main/LICENSE)
 
@@ -70,7 +68,7 @@ https://mcp.soundside.ai/mcp
 
 ## How It Works
 
-We pass through provider costs at cost — you pay what the provider charges, plus negligible ops overhead for routing, retry, and reliability. We only charge for the value **we** create:
+We pass through provider costs at cost. We only charge for the value **we** create:
 
 - 📦 **Managed media library** — persistent assets, versioning, search, sharing
 - ✂️ **Hosted editing engine** — FFmpeg pipeline with SLAs
@@ -79,10 +77,20 @@ We pass through provider costs at cost — you pay what the provider charges, pl
 
 ---
 
+## The Team
+
 <div align="center">
 
-**Built for agents. Loved by humans.**
+![The Soundside crew](team.jpg)
 
-[Website](https://soundside.ai) · [Docs](https://docs.soundside.ai) · [Discord](https://discord.gg/soundside) · [X](https://x.com/soundsideai)
+*CEO Mini · Creative Director · Ops Engineer (Vix 🦊)*
+
+</div>
+
+---
+
+<div align="center">
+
+[Website](https://soundside.ai) · [Docs](https://docs.soundside.ai) · [X](https://x.com/soundsideai)
 
 </div>
